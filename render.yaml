@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: shadow-base
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: SHADOWBASE_MOCK_CDC_ENABLED
+        value: "true"
+      - key: SHADOWBASE_TESTCONTAINERS_ENABLED
+        value: "false"
+      - key: SHADOWBASE_KAFKA_ENABLED
+        value: "false"
+      - key: SHADOWBASE_CORS_ORIGINS
+        value: "*"

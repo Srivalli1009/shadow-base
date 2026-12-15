@@ -1,0 +1,6 @@
+Backend/target
+Backend/data
+Frontend/node_modules
+Frontend/dist
+.git
+.env

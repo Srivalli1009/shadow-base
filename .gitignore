@@ -1,0 +1,19 @@
+# Build & Dependency Artifacts
+Backend/target/
+Backend/data/
+Backend/.mvn/
+Frontend/node_modules/
+Frontend/dist/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# IDE & OS Files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

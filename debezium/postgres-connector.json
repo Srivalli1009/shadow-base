@@ -1,0 +1,18 @@
+{
+  "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+  "tasks.max": "1",
+  "database.hostname": "mock-prod-db",
+  "database.port": "5432",
+  "database.user": "shadowbase",
+  "database.password": "shadowbase_secret",
+  "database.dbname": "mock_production",
+  "topic.prefix": "shadowbase",
+  "schema.include.list": "public",
+  "table.include.list": "public.customers,public.products,public.orders,public.payments,public.audit_logs",
+  "plugin.name": "pgoutput",
+  "publication.name": "shadowbase_pub",
+  "slot.name": "shadowbase_slot",
+  "decimal.handling.mode": "double",
+  "time.precision.mode": "connect",
+  "tombstones.on.delete": "false"
+}
